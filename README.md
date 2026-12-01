@@ -14,10 +14,10 @@ A structured collection of coding solutions from LeetCode and CodeChef, document
 <!-- START_OVERALL_STATS -->
 | Metric | Total Count |
 | :--- | :---: |
-| 🎯 **Total Unique Problems Documented** | **169** |
-| 💻 **LeetCode Unique Problems** | **157** |
+| 🎯 **Total Unique Problems Documented** | **170** |
+| 💻 **LeetCode Unique Problems** | **158** |
 | 👨‍🍳 **CodeChef Unique Problems** | **12** |
-| 📂 **Total Solution Files Tracked** | **170** |
+| 📂 **Total Solution Files Tracked** | **171** |
 <!-- END_OVERALL_STATS -->
 
 > *Statistics reflect unique problems solved and tracked within this repository. Duplicate solutions (such as alternative approaches to the same problem) are preserved as distinct files but deduplicated in unique problem counts.*
@@ -29,9 +29,9 @@ A structured collection of coding solutions from LeetCode and CodeChef, document
 <!-- START_PLATFORM_OVERVIEW -->
 | Platform | Problems | Organization | Explore |
 | :--- | :--- | :--- | :--- |
-| **LeetCode** | 157 unique (158 solutions) | Easy / Medium / Hard / Contests | [View Solutions](LeetCode/README.md) |
+| **LeetCode** | 158 unique (159 solutions) | Easy / Medium / Hard / Contests | [View Solutions](LeetCode/README.md) |
 | **CodeChef** | 12 unique (12 solutions) | Difficulty Rating / Contests | [View Solutions](CodeChef/README.md) |
-| **Total** | **169 unique** (170 solutions) | — | — |
+| **Total** | **170 unique** (171 solutions) | — | — |
 <!-- END_PLATFORM_OVERVIEW -->
 
 ---
