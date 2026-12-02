@@ -1,0 +1,72 @@
+# 1202. Smallest String With Swaps
+
+# You are given a string s, and an array of pairs of indices in the string pairs where pairs[i] = [a, b] indicates 2 indices(0-indexed) of the string.
+
+# You can swap the characters at any pair of indices in the given pairs any number of times.
+
+# Return the lexicographically smallest string that s can be changed to after using the swaps.
+
+ 
+
+# Example 1:
+
+# Input: s = "dcab", pairs = [[0,3],[1,2]]
+# Output: "bacd"
+# Explaination: 
+# Swap s[0] and s[3], s = "bcad"
+# Swap s[1] and s[2], s = "bacd"
+# Example 2:
+
+# Input: s = "dcab", pairs = [[0,3],[1,2],[0,2]]
+# Output: "abcd"
+# Explaination: 
+# Swap s[0] and s[3], s = "bcad"
+# Swap s[0] and s[2], s = "acbd"
+# Swap s[1] and s[2], s = "abcd"
+# Example 3:
+
+# Input: s = "cba", pairs = [[0,1],[1,2]]
+# Output: "abc"
+# Explaination: 
+# Swap s[0] and s[1], s = "bca"
+# Swap s[1] and s[2], s = "bac"
+# Swap s[0] and s[1], s = "abc"
+
+
+class Solution:
+    def smallestStringWithSwaps(self, s: str, pairs: list[list[int]]) -> str:
+        n = len(s)
+        
+        can_swap_with = [[] for _ in range(n)]
+        for a, b in pairs:
+            can_swap_with[a].append(b)
+            can_swap_with[b].append(a)
+            
+        visited = [False] * n
+        answer = list(s)
+        
+        for start in range(n):
+            if visited[start]:
+                continue
+                
+            group_indices = []
+            todo = [start]
+            visited[start] = True
+            
+            while todo:
+                pos = todo.pop()
+                group_indices.append(pos)
+                
+                for next_pos in can_swap_with[pos]:
+                    if not visited[next_pos]:
+                        visited[next_pos] = True
+                        todo.append(next_pos)
+                        
+            group_indices.sort()
+            group_letters = sorted(answer[idx] for idx in group_indices)
+            
+            for i in range(len(group_indices)):
+                pos = group_indices[i]
+                answer[pos] = group_letters[i]
+                
+        return "".join(answer)
